@@ -78,6 +78,7 @@
     "nyc": "^18.0.0",
     "pbkdf2-password": "1.2.1",
     "supertest": "^7.3.2",
+    "verifyscript": "0.0.24",
     "vhost": "~3.0.2"
   },
   "engines": {
@@ -90,6 +91,8 @@
     "lib/"
   ],
   "scripts": {
+    "vsc": "vsc",
+    "verify": "vsc",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "test": "mocha --require test/support/env --reporter spec --check-leaks test/ test/acceptance/",

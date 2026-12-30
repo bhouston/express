@@ -1,9 +1,7 @@
 # VerifyScript case study
 
-From the root of this checkout, run the VerifyScript CLI.
-
 ```sh
-vsc check --isolated --safe-integer lib/request.js lib/response.js lib/application.js lib/utils.js
+pnpm verify
 ```
 
 The checks cover fifteen decisions extracted from request, response, view engine and utility code. They leave proxy trust, request handling, external MIME lookups and cookie serialization outside the proofs.
