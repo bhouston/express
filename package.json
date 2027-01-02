@@ -78,7 +78,7 @@
     "nyc": "^18.0.0",
     "pbkdf2-password": "1.2.1",
     "supertest": "^7.3.2",
-    "verifyscript": "0.0.24",
+    "verifyscript": "0.0.26",
     "vhost": "~3.0.2"
   },
   "engines": {
